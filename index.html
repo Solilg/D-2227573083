@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivero Las Heras · Más de 20 años entre plantas</title>
+<meta name="description" content="Vivero Las Heras: más de veinte años de plantas, macetas, tierras, abonos, herramientas y adornos de jardín. Atención familiar y 4,7 estrellas en Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- Adornos reutilizables (rosa, hoja, capullo) para los separadores -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="p" d="M0 0 C -14 -6 -15 -24 0 -27 C 15 -24 14 -6 0 0 Z"/>
+    <g id="rosa">
+      <g fill="#efb2bf" stroke="#a5566b" stroke-width=".8">
+        <use href="#p"/><use href="#p" transform="rotate(60)"/><use href="#p" transform="rotate(120)"/>
+        <use href="#p" transform="rotate(180)"/><use href="#p" transform="rotate(240)"/><use href="#p" transform="rotate(300)"/>
+      </g>
+      <g fill="#e48ea2" stroke="#a5566b" stroke-width=".7" transform="scale(.68) rotate(30)">
+        <use href="#p"/><use href="#p" transform="rotate(72)"/><use href="#p" transform="rotate(144)"/>
+        <use href="#p" transform="rotate(216)"/><use href="#p" transform="rotate(288)"/>
+      </g>
+      <circle r="7.5" fill="#cf6f88"/>
+      <path d="M0 0 C 3 -3 6 0 3 4 C -1 7 -6 3 -4 -2 C -2 -7 6 -8 8 -2" fill="none" stroke="#86354a"/>
+    </g>
+    <g id="hoja">
+      <path d="M0 0 C 6 -9 20 -11 30 0 C 20 11 6 9 0 0 Z" fill="#6b8a5a" stroke="#2f4a32" stroke-width=".8"/>
+      <path d="M1 0 L 27 0" stroke="#2f4a32" stroke-width=".6"/>
+    </g>
+    <g id="capullo">
+      <path d="M0 0 C -6 -6 -5 -16 0 -20 C 5 -16 6 -6 0 0 Z" fill="#e48ea2" stroke="#a5566b" stroke-width=".8"/>
+      <path d="M0 2 C -7 -2 -8 -8 -6 -12 M0 2 C 7 -2 8 -8 6 -12" fill="none" stroke="#2f4a32" stroke-width="1.2"/>
+    </g>
+    <g id="guirnalda">
+      <path d="M10 40 C 80 10 150 70 240 40 M400 40 C 320 70 250 10 160 40" fill="none" stroke="#5b4a2f" stroke-width="2"/>
+      <path d="M240 40 C 300 15 340 60 400 40" fill="none" stroke="#5b4a2f" stroke-width="2"/>
+      <use href="#hoja" transform="translate(70 26) rotate(200)"/><use href="#hoja" transform="translate(110 36) rotate(-20)"/>
+      <use href="#hoja" transform="translate(170 48) rotate(160)"/><use href="#hoja" transform="translate(228 42) rotate(20)"/>
+      <use href="#hoja" transform="translate(290 30) rotate(200)"/><use href="#hoja" transform="translate(330 44) rotate(-15)"/>
+      <use href="#capullo" transform="translate(40 34) rotate(-60)"/><use href="#capullo" transform="translate(370 46) rotate(60)"/>
+      <use href="#rosa" transform="translate(140 38) scale(.7)"/><use href="#rosa" transform="translate(260 40) scale(.7)"/>
+      <use href="#rosa" transform="translate(200 38)"/>
+    </g>
+  </defs>
+</svg>
+
+<div class="borde borde-izq" aria-hidden="true"></div>
+<div class="borde borde-der" aria-hidden="true"></div>
+
+<header class="barra">
+  <a class="marca" href="#inicio">Vivero <em>Las Heras</em></a>
+  <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a href="#historia">Nuestra historia</a>
+    <a href="#tienda">Tienda</a>
+    <a href="#jardineria">Jardinería a domicilio</a>
+    <a href="#resenas">Reseñas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="carrito-btn" aria-label="Ver carrito">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.5h7.7a2 2 0 0 0 1.9-1.4L21 8H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.5" fill="currentColor"/><circle cx="17" cy="20" r="1.5" fill="currentColor"/></svg>
+    <span class="contador" hidden>0</span>
+  </button>
+</header>
+
+<main>
+  <!-- PORTADA -->
+  <section id="inicio" class="portada">
+    <div class="portada-texto">
+      <p class="sobretitulo">Desde hace más de veinte años</p>
+      <h1>Un vivero de familia,<br><span>lleno de vida</span></h1>
+      <p>Plantas de interior y exterior, flores de estación, cactus y suculentas, macetas, tierras,
+        abonos, herramientas y adornos para tu jardín. Todo en un solo lugar, con la atención
+        de siempre.</p>
+      <div class="botones">
+        <a class="btn" href="#tienda">Ver la tienda</a>
+        <a class="btn btn-borde" href="#jardineria">Jardinería a domicilio</a>
+      </div>
+      <p class="estrellas-google"><span aria-hidden="true">★★★★★</span> 4,7 en Google Maps, con más de 390 opiniones</p>
+    </div>
+    <figure class="portada-foto">
+      <img src="img/invernadero.webp" alt="Invernadero del vivero con macetas colgantes en flor">
+    </figure>
+  </section>
+
+  <svg class="separador" viewBox="0 0 410 80" aria-hidden="true"><use href="#guirnalda"/></svg>
+
+  <!-- HISTORIA / ANTIGÜEDAD -->
+  <section id="historia" class="historia">
+    <h2>Más de dos décadas entre plantas</h2>
+    <p class="intro">Generaciones de vecinos y familias que viajan desde lejos eligen el vivero desde
+      hace más de veinte años. Lo que nos sostiene es lo mismo que el primer día: plantas sanas,
+      muchísima variedad y tiempo para asesorar a cada persona.</p>
+    <div class="cifras">
+      <div><strong>+20</strong><span>años de trayectoria</span></div>
+      <div><strong>4,7★</strong><span>con más de 390 opiniones en Google</span></div>
+      <div><strong>Cientos</strong><span>de variedades de plantas</span></div>
+    </div>
+    <div class="galeria">
+      <img src="img/pasillo-flores.webp" alt="Pasillo del invernadero con petunias y plantines de colores">
+      <img src="img/suculentas.webp" alt="Mesada con decenas de suculentas en macetas de colores">
+      <img src="img/cactus.png" alt="Cactus de distintas especies en macetas">
+    </div>
+  </section>
+
+  <!-- VARIEDAD -->
+  <section class="variedad">
+    <h2>Todo lo que tu jardín necesita</h2>
+    <ul class="chips">
+      <li>Plantas de interior</li><li>Plantas de exterior</li><li>Flores de estación</li>
+      <li>Rosales y trepadoras</li><li>Cactus y suculentas</li><li>Aromáticas y frutales</li>
+      <li>Macetas de todo tipo</li><li>Tierras y abonos</li><li>Fertilizantes e insecticidas</li>
+      <li>Herramientas de trabajo</li><li>Adornos de jardín</li><li>Juegos de jardín</li>
+    </ul>
+  </section>
+
+  <svg class="separador" viewBox="0 0 410 80" aria-hidden="true"><use href="#guirnalda"/></svg>
+
+  <!-- TIENDA -->
+  <section id="tienda" class="tienda">
+    <h2>Tienda</h2>
+    <p class="intro">Armá tu pedido y mandalo por WhatsApp: te confirmamos stock y precio final.</p>
+    <div class="filtros" role="tablist"></div>
+    <div class="productos"></div>
+    <p class="aviso">Fotos ilustrativas. Los precios son de referencia y se confirman al recibir el pedido.</p>
+  </section>
+
+  <svg class="separador" viewBox="0 0 410 80" aria-hidden="true"><use href="#guirnalda"/></svg>
+
+  <!-- JARDINERÍA A DOMICILIO -->
+  <section id="jardineria" class="jardineria">
+    <h2>Jardinería a domicilio</h2>
+    <p class="intro">Vamos a tu casa y dejamos tu jardín como lo imaginás: diseñamos, plantamos y lo
+      cuidamos con las plantas del vivero.</p>
+    <div class="antes-despues">
+      <figure><img src="img/trabajo-antes.webp" alt="Cantero de ladrillos recién armado, con tierra preparada"><figcaption>Antes</figcaption></figure>
+      <figure><img src="img/trabajo-despues.webp" alt="El mismo cantero con un jazmín plantado y piedras blancas"><figcaption>Después</figcaption></figure>
+    </div>
+    <ul class="servicios">
+      <li><strong>Diseño y armado de canteros</strong> con ladrillo, piedra o madera.</li>
+      <li><strong>Plantación</strong> de árboles, arbustos, rosales y flores de estación.</li>
+      <li><strong>Preparación de suelo</strong> con tierra fértil y abonos.</li>
+      <li><strong>Poda y mantenimiento</strong> periódico de parques y jardines.</li>
+      <li><strong>Armado de macetas y jardineras</strong> para balcones y patios.</li>
+    </ul>
+    <a class="btn" data-wsp="Hola! Quería consultar por un trabajo de jardinería a domicilio." href="#">Pedir presupuesto por WhatsApp</a>
+  </section>
+
+  <svg class="separador" viewBox="0 0 410 80" aria-hidden="true"><use href="#guirnalda"/></svg>
+
+  <!-- RESEÑAS -->
+  <section id="resenas" class="resenas">
+    <h2>Lo que dicen quienes nos visitan</h2>
+    <p class="intro"><span class="dorado">★★★★★</span> 4,7 de promedio en más de 390 opiniones de Google Maps</p>
+    <div class="tarjetas">
+      <blockquote><p>“Como hace más de veinte años, junto a mi familia y amigos adquirimos las mejores
+        plantas, elementos de trabajo, adornos, macetas… todas las maravillas que se puedan imaginar
+        las van a encontrar aquí.”</p><cite>Gladis Garcia</cite></blockquote>
+      <blockquote><p>“El mejor vivero para nosotros. Vivimos en Villa Urquiza y siempre que viajamos a
+        Las Heras compramos en el lugar. La atención de las chicas siempre muy profesional.”</p><cite>Emiliano Escudero</cite></blockquote>
+      <blockquote><p>“Variedad de plantas, buen precio y asesoramiento. Lo único malo es que uno va a
+        comprar una planta, se tienta y compra diez.”</p><cite>Fabian Im Cristales</cite></blockquote>
+      <blockquote><p>“Excelente atención, muy buena predisposición para informar, te dan todo el tiempo
+        que necesitás. 10 puntos en cordialidad y calidad de mercadería.”</p><cite>Guillermo G</cite></blockquote>
+      <blockquote><p>“Es un lugar maravilloso. Todas las plantas y toda la variedad que tienen son
+        hermosas, y qué decir de la atención. ¡Excelente!”</p><cite>Katty Haedo</cite></blockquote>
+    </div>
+    <a class="btn btn-borde" href="https://maps.google.com/?cid=4804017173479423903" target="_blank" rel="noopener">Ver todas en Google Maps</a>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Visitanos</h2>
+    <div class="datos">
+      <p><strong>Dirección:</strong> Moreno 1250, General Las Heras, Buenos Aires</p>
+      <p><strong>Horarios:</strong> consultá días y horarios por WhatsApp.</p>
+      <p><strong>WhatsApp:</strong> <a href="#" data-wsp="Hola! Quería hacer una consulta.">escribinos</a></p>
+    </div>
+    <a class="btn" href="https://maps.google.com/?cid=4804017173479423903" target="_blank" rel="noopener">Cómo llegar</a>
+  </section>
+</main>
+
+<footer class="pie">
+  <p>Vivero Las Heras · Más de veinte años entre plantas</p>
+</footer>
+
+<!-- CARRITO -->
+<div class="velo" hidden></div>
+<aside class="carrito" aria-label="Carrito de compras" aria-hidden="true">
+  <div class="carrito-cabeza">
+    <h2>Tu pedido</h2>
+    <button class="cerrar" aria-label="Cerrar carrito">×</button>
+  </div>
+  <ul class="carrito-lista"></ul>
+  <p class="carrito-vacio">Todavía no agregaste nada.</p>
+  <div class="carrito-pie">
+    <p class="carrito-total">Total estimado: <strong>$0</strong></p>
+    <label>Tu nombre <input type="text" class="cliente" autocomplete="name"></label>
+    <button class="btn enviar">Enviar pedido por WhatsApp</button>
+    <button class="vaciar">Vaciar carrito</button>
+  </div>
+</aside>
+
+<div class="aviso-agregado" role="status" aria-live="polite"></div>
+
+<script src="tienda.js"></script>
+</body>
+</html>
